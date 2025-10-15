@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* src/index.css (or wherever your CSS file is) */
+@layer base {
+  html {
+    font-family: Montserrat, system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Nunito Sans", system-ui, sans-serif;
+  }
+}
+
+.react-multiple-carousel__arrow {
+  top: 35% !important;
+  width: 20px !important;
+  /* Reduced width */
+  height: 20px !important;
+  /* Reduced height */
+  font-size: 8px !important;
+  /* Smaller icon */
+}
+
+/* Right Arrow */
+.react-multiple-carousel__arrow--right {
+  right: 4% !important;
+  background-color: #214842 !important;
+}
+
+/* Left Arrow */
+.react-multiple-carousel__arrow--left {
+  left: 2% !important;
+  background-color: #214842 !important;
+}
+
+/* Adjust for tablets */
+@media (max-width: 1024px) {
+  .react-multiple-carousel__arrow {
+    width: 18px !important;
+    height: 18px !important;
+    font-size: 7px !important;
+  }
+
+  .react-multiple-carousel__arrow--right {
+    right: 3% !important;
+  }
+
+  .react-multiple-carousel__arrow--left {
+    left: 3% !important;
+  }
+}
+
+/* Adjust for mobile screens */
+@media (max-width: 767px) {
+  .react-multiple-carousel__arrow {
+    width: 16px !important;
+    /* Even smaller arrows */
+    height: 16px !important;
+    font-size: 6px !important;
+  }
+
+  .react-multiple-carousel__arrow--right {
+    right: 2% !important;
+  }
+
+  .react-multiple-carousel__arrow--left {
+    left: 2% !important;
+  }
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+/* styles.css */
+ul li::marker {
+  color: #258f67;
+  font-size: 1.5rem;
+}
+
+ul {
+  color: #333;
+  /* Text color */
+}
+
+@media (min-width: 1024px) {
+  .mobile-filter-button {
+    display: none !important;
+  }
+}

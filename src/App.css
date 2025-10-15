@@ -1,0 +1,30 @@
+@media (max-width: 320px) {
+    .btn-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+}
+
+.line-through {
+    text-decoration: line-through;
+}
+/* .customWidth{
+    width: 69rem !important;
+} */
+/* @media screen and (width<1200px) {
+    .customWidth{
+        width: 69rem !important;
+    }   
+} */
+
+.hide-scrollbar {
+    overflow: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
